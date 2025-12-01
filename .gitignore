@@ -1,0 +1,48 @@
+# Unity generated folders
+LawnCareSimulator/[Ll]ibrary/
+LawnCareSimulator/[Tt]emp/
+LawnCareSimulator/[Oo]bj/
+LawnCareSimulator/[Bb]uild/
+LawnCareSimulator/[Bb]uilds/
+LawnCareSimulator/[Ll]ogs/
+LawnCareSimulator/[Uu]ser[Ss]ettings/
+
+# Memory dumps
+*.hprof
+
+# VS Code
+.vscode/
+.idea/
+
+# OS generated
+.DS_Store
+Thumbs.db
+
+# Local AI/Agent settings
+.claude/
+.gemini/
+*.backup
+
+# Visual Studio / MonoDevelop
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.opendb
+*.VC.db
+
+# Unity3D generated meta files
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# Builds
+*.apk
+*.unitypackage

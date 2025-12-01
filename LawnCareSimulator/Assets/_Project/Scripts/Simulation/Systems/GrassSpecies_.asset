@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0b060e12564a3814683142896ec94e07, type: 3}
+  m_Name: GrassSpecies_
+  m_EditorClassIdentifier: 
+  speciesId: 
+  displayName: 
+  scientificName: 
+  description: 
+  baseGrowthRateMmPerDay: 3.5
+  optimalTempC: {x: 15, y: 24}
+  minGrowthTempC: 5
+  maxGrowthTempC: 35
+  dormancyTempC: 0
+  shadeTolerancePercent: 40
+  droughtTolerancePercent: 50
+  maxHeightMm: 100
+  recommendedMowHeightMm: {x: 60, y: 80}
+  germinationDays: 14
+  waterConsumptionMmPerDay: 4
+  nitrogenUptakePerDay: 0.5
+  phosphorusUptakePerDay: 0.2
+  potassiumUptakePerDay: 0.3
+  optimalPH: {x: 6, y: 7}
+  minSunHours: 6
+  bladeWidthMm: 3
+  healthyColor: {r: 0.13, g: 0.55, b: 0.13, a: 1}
+  stressedColor: {r: 0.56, g: 0.93, b: 0.56, a: 1}
+  dormantColor: {r: 0.72, g: 0.65, b: 0.42, a: 1}
+  deadColor: {r: 0.55, g: 0.47, b: 0.4, a: 1}
+  textureVariation: 0.3
+  seasonType: 0
+  growthHabit: 0
+  wearTolerance: 50
+  saltTolerance: 30
+  diseaseResistance: 50
+  unlockLevel: 1
+  unlockCost: 0
