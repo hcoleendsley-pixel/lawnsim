@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a2d349800160d474fb6193c0d6d7445c, type: 3}
+  m_Name: PostemergentSprayer
+  m_EditorClassIdentifier: 
+  toolName: Postemergent Sprayer
+  description: Kill existing crabgrass (most effective on young weeds)
+  icon: {fileID: 0}
+  modelPrefab: {fileID: 0}
+  toolType: 3
+  useDuration: 1.5
+  cooldown: 0.5
+  range: 2
+  areaOfEffect: 0
+  cuttingHeightMM: 75
+  applicationRate: 1
+  productType: 8
+  useSound: {fileID: 0}
+  startSound: {fileID: 0}
+  stopSound: {fileID: 0}
+  useAnimationTrigger: Use
